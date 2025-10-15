@@ -1,0 +1,143 @@
+:root {
+  --bg: #643f3f;
+  --card-bg: #dab3b3;
+  --wine: #5b0f1f;
+  --muted: #4e4949;
+  --glass: rgba(180, 122, 122, 0.6);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #e4c7c7);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+  background: var(--card-bg);
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(110, 110, 155, 0.08);
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  overflow: hidden;
+}
+
+.avatar-area {
+  background: linear-gradient(180deg, var(--wine), #ad6a73);
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 6px solid rgba(150, 49, 49, 0.14);
+  box-shadow: 0 10px 24px rgba(91,15,31,0.18);
+}
+
+.content {
+  padding: 36px;
+}
+
+.name {
+  font-size: 28px;
+  margin-bottom: 6px;
+  color: var(--wine);
+}
+
+.role {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.bio {
+  line-height: 1.5;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.social {
+  background: var(--glass);
+  border: 1px solid rgba(10, 10, 10, 0.05);
+  border-radius: 10px;
+  padding: 10px 14px;
+  color: #833535;
+  text-decoration: none;
+  font-weight: 600;
+  backdrop-filter: blur(6px);
+  transition: 0.3s;
+}
+
+.social:hover {
+  background: var(--wine);
+  color: #080808;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  background: var(--wine);
+  color: #e6dede;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1px solid rgba(56, 54, 54, 0.06);
+  color: #161212;
+}
+
+.footer {
+  padding: 18px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  background: transparent;
+}
+
+@media (max-width: 800px) {
+  .card {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+
+  .avatar {
+    width: 160px;
+    height: 160px;
+  }
+}
